@@ -1,0 +1,8 @@
+{
+  "generatorName": "typescript-fetch",
+  "inputSpec": "https://oee-be.vercel.app/api/v1/openapi.json",
+  "outputDir": "src/lib/api/generated",
+  "additionalProperties": {
+    "supportsES6": true
+  }
+}
